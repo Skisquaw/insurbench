@@ -27,10 +27,10 @@ private. Corpus sizes and evaluation volumes are withheld.
 
 ## Explore the results
 
-[Open the interactive leaderboard](index.html) to filter by task, search models,
+[Open the live interactive leaderboard](https://skisquaw.github.io/insurbench/) to filter by task, search models,
 and sort available quality, cost, or latency measures. Filter selections are
-stored in the link for sharing. GitHub's file view displays HTML source; download
-this folder and open `index.html`, or use a static host, to use the interactive view.
+stored in the link for sharing. For offline use, download this folder and open
+`index.html`.
 
 ## Overall rankings: Insurbench Composite Quality v1
 
