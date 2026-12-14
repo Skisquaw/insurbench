@@ -1,0 +1,39 @@
+category,evidence_class,native_model_version,share_pct,snapshot_date,source_id
+Marketing/Spam,output_distribution_not_accuracy,unknown,35.03,2025-03-25,legacy-category-distribution
+Carrier Notification,output_distribution_not_accuracy,unknown,17.93,2025-03-25,legacy-category-distribution
+Renewal - Non-renewal Processing,output_distribution_not_accuracy,unknown,8.1,2025-03-25,legacy-category-distribution
+New Customer - New Business Request,output_distribution_not_accuracy,unknown,6.47,2025-03-25,legacy-category-distribution
+2FA Code/Login,output_distribution_not_accuracy,unknown,6.23,2025-03-25,legacy-category-distribution
+Certificate of Insurance Request,output_distribution_not_accuracy,unknown,4.16,2025-03-25,legacy-category-distribution
+Endorsement Request,output_distribution_not_accuracy,unknown,3.34,2025-03-25,legacy-category-distribution
+Existing Customer - New Business Request,output_distribution_not_accuracy,unknown,2.57,2025-03-25,legacy-category-distribution
+Policy Cancellation Request,output_distribution_not_accuracy,unknown,1.87,2025-03-25,legacy-category-distribution
+Non-payment Cancellation Notice Processing,output_distribution_not_accuracy,unknown,1.56,2025-03-25,legacy-category-distribution
+Underwriting Cancellation Notice Processing,output_distribution_not_accuracy,unknown,1.34,2025-03-25,legacy-category-distribution
+Agency Report,output_distribution_not_accuracy,unknown,1.19,2025-03-25,legacy-category-distribution
+Payment Submission Request,output_distribution_not_accuracy,unknown,1.06,2025-03-25,legacy-category-distribution
+Reshop Request,output_distribution_not_accuracy,unknown,1.06,2025-03-25,legacy-category-distribution
+Claims Assistance,output_distribution_not_accuracy,unknown,0.99,2025-03-25,legacy-category-distribution
+Payment Questions,output_distribution_not_accuracy,unknown,0.95,2025-03-25,legacy-category-distribution
+General Policy Document Request,output_distribution_not_accuracy,unknown,0.86,2025-03-25,legacy-category-distribution
+Evidence of Insurance Request,output_distribution_not_accuracy,unknown,0.79,2025-03-25,legacy-category-distribution
+Policy Review Request,output_distribution_not_accuracy,unknown,0.57,2025-03-25,legacy-category-distribution
+Proof of Insurance Request,output_distribution_not_accuracy,unknown,0.46,2025-03-25,legacy-category-distribution
+Reinstatement,output_distribution_not_accuracy,unknown,0.44,2025-03-25,legacy-category-distribution
+Premium Audit Request,output_distribution_not_accuracy,unknown,0.4,2025-03-25,legacy-category-distribution
+Contact Information Update,output_distribution_not_accuracy,unknown,0.4,2025-03-25,legacy-category-distribution
+Loss Run Report Request,output_distribution_not_accuracy,unknown,0.37,2025-03-25,legacy-category-distribution
+Policy Inspection Request,output_distribution_not_accuracy,unknown,0.33,2025-03-25,legacy-category-distribution
+Appointments,output_distribution_not_accuracy,unknown,0.29,2025-03-25,legacy-category-distribution
+Refund Processing Request,output_distribution_not_accuracy,unknown,0.26,2025-03-25,legacy-category-distribution
+New Business Request,output_distribution_not_accuracy,unknown,0.2,2025-03-25,legacy-category-distribution
+AOR/BOR Change Processing,output_distribution_not_accuracy,unknown,0.2,2025-03-25,legacy-category-distribution
+Policy Transition Request,output_distribution_not_accuracy,unknown,0.2,2025-03-25,legacy-category-distribution
+Rewrite,output_distribution_not_accuracy,unknown,0.11,2025-03-25,legacy-category-distribution
+Agency Principal or Owner Communication,output_distribution_not_accuracy,unknown,0.09,2025-03-25,legacy-category-distribution
+Payment Setup Request,output_distribution_not_accuracy,unknown,0.04,2025-03-25,legacy-category-distribution
+Non-actionable Categories - Carrier Notification,output_distribution_not_accuracy,unknown,0.04,2025-03-25,legacy-category-distribution
+Non-renewal Processing,output_distribution_not_accuracy,unknown,0.04,2025-03-25,legacy-category-distribution
+Non-actionable,output_distribution_not_accuracy,unknown,0.02,2025-03-25,legacy-category-distribution
+Error,output_distribution_not_accuracy,unknown,0.02,2025-03-25,legacy-category-distribution
+Policy Document Request,output_distribution_not_accuracy,unknown,0.02,2025-03-25,legacy-category-distribution

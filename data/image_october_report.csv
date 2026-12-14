@@ -1,0 +1,15 @@
+baseline,cost_index_pct,model,reference_model,reported_win_or_tie_pct_resolved,source_id
+gemini-3.7-flash,482.5,gpt-6.1-sol,gemini-3.7-flash,89.0,google-october-2026-report
+gemini-3.7-flash,420.0,gpt-6-sol,gemini-3.7-flash,87.0,google-october-2026-report
+gemini-3.7-flash,850.0,opus-5.5,gemini-3.7-flash,85.0,google-october-2026-report
+gemini-3.7-flash,25.0,gpt-6-luna,gemini-3.7-flash,81.0,google-october-2026-report
+gemini-3.7-flash,827.5,gpt-5.6-sol,gemini-3.7-flash,81.0,google-october-2026-report
+gemini-3.7-flash,1005.0,opus-5,gemini-3.7-flash,78.0,google-october-2026-report
+gemini-3.7-flash,342.5,sonnet-5.5,gemini-3.7-flash,73.0,google-october-2026-report
+gemini-3.7-flash,165.0,gemini-3.8-flash,gemini-3.7-flash,60.0,google-october-2026-report
+gemini-3.7-flash,40.0,gpt-5.6-luna,gemini-3.7-flash,55.0,google-october-2026-report
+gemini-3.7-flash,385.0,sonnet-5,gemini-3.7-flash,47.0,google-october-2026-report
+gemini-3.7-flash,420.0,gemini-2.5-pro,gemini-3.7-flash,39.0,google-october-2026-report
+gemini-3.7-flash,350.0,gpt-5.6-terra,gemini-3.7-flash,31.0,google-october-2026-report
+gemini-3.7-flash,85.0,qwen3.8-27b,gemini-3.7-flash,11.0,google-october-2026-report
+True,100.0,gemini-3.7-flash,gemini-3.7-flash,,google-october-2026-report

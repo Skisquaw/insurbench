@@ -1,0 +1,24 @@
+{
+  "tracks": [
+    {
+      "track": "getCOI",
+      "status": "legacy_paired_comparison_only_no_current_ranking",
+      "scope": "sandbox_stage_park_reject; completed-write quality unscored"
+    },
+    {
+      "track": "amendment",
+      "status": "historical_runtime_observations_quality_unscored",
+      "scope": "sandbox_stage_park_reject; completed-write quality unscored"
+    },
+    {
+      "track": "amsUpdate",
+      "status": "historical_runtime_observations_quality_unscored",
+      "scope": "sandbox_stage_park_reject; completed-write quality unscored"
+    },
+    {
+      "track": "addPolicy",
+      "status": "quality_results_not_published",
+      "scope": "sandbox_stage_park_reject; completed-write quality unscored"
+    }
+  ]
+}

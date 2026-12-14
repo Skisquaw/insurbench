@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="921.6pt" height="460.8pt" viewBox="0 0 921.6 460.8" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-13T21:47:19.784859</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.5, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 460.8 
+L 921.6 460.8 
+L 921.6 0 
+L 0 0 
+z
+" style="fill: #101722"/>
+  </g>
+  <g id="text_1">
+   <text style="font-weight: 700; font-size: 21px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #77e4bd" x="64.512" y="78.336" transform="rotate(-0 64.512 78.336)">INSURBENCH</text>
+  </g>
+  <g id="text_2">
+   <text style="font-weight: 700; font-size: 46px; font-family: 'DejaVu Sans'; fill: #e8edf6" transform="translate(64.512 177.078287)">AI for Insurance</text>
+   <text style="font-weight: 700; font-size: 46px; font-family: 'DejaVu Sans'; fill: #e8edf6" transform="translate(64.512 225.792)">Operations</text>
+  </g>
+  <g id="text_3">
+   <text style="font-size: 19px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #aebcd0" x="64.512" y="331.776" transform="rotate(-0 64.512 331.776)">Document understanding · Browser automation</text>
+  </g>
+  <g id="text_4">
+   <text style="font-size: 19px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #77e4bd" x="64.512" y="382.464" transform="rotate(-0 64.512 382.464)">Quality · Cost · Latency</text>
+  </g>
+  <g id="text_5">
+   <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #aebcd0" x="64.512" y="428.544" transform="rotate(-0 64.512 428.544)">Versioned results across carrier portals and AMS systems</text>
+  </g>
+ </g>
+</svg>

@@ -1,0 +1,10 @@
+combined_consensus_mae,native_model_version,provider_label,report_date,source_id,task
+0.25,unknown,groq,20250905,legacy-service-qa,service_quality_rating_not_email_categorization
+0.34,unknown,openai,20250905,legacy-service-qa,service_quality_rating_not_email_categorization
+0.37,unknown,gemini,20250905,legacy-service-qa,service_quality_rating_not_email_categorization
+0.23,unknown,openai,20250909,legacy-service-qa,service_quality_rating_not_email_categorization
+0.26,unknown,groq,20250909,legacy-service-qa,service_quality_rating_not_email_categorization
+0.29,unknown,gemini,20250909,legacy-service-qa,service_quality_rating_not_email_categorization
+0.24,unknown,openai,20250909,legacy-service-qa,service_quality_rating_not_email_categorization
+0.27,unknown,groq,20250909,legacy-service-qa,service_quality_rating_not_email_categorization
+0.31,unknown,gemini,20250909,legacy-service-qa,service_quality_rating_not_email_categorization

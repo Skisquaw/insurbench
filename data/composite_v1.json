@@ -1,0 +1,428 @@
+{
+  "name": "Insurbench Composite Quality",
+  "version": "ICQ-v1",
+  "weights": {
+    "categorization": 0.25,
+    "image": 0.25,
+    "pdf": 0.25,
+    "browser": 0.25
+  },
+  "rows": [
+    {
+      "model": "fable-5",
+      "rank": null,
+      "score": null,
+      "coverage": "partial",
+      "eligible": false,
+      "track_scores": {},
+      "version": "ICQ-v1",
+      "cohort": "2026-09-24-to-2026-10-01"
+    },
+    {
+      "model": "fable-5-low",
+      "rank": null,
+      "score": null,
+      "coverage": "partial",
+      "eligible": false,
+      "track_scores": {},
+      "version": "ICQ-v1",
+      "cohort": "2026-09-24-to-2026-10-01"
+    },
+    {
+      "model": "fable-5.1-low",
+      "rank": null,
+      "score": null,
+      "coverage": "partial",
+      "eligible": false,
+      "track_scores": {
+        "categorization": 92.0,
+        "pdf": 76.47
+      },
+      "version": "ICQ-v1",
+      "cohort": "2026-09-24-to-2026-10-01"
+    },
+    {
+      "model": "gemini-2.5-pro",
+      "rank": null,
+      "score": null,
+      "coverage": "partial",
+      "eligible": false,
+      "track_scores": {
+        "categorization": 76.0,
+        "image": 39.0
+      },
+      "version": "ICQ-v1",
+      "cohort": "2026-09-24-to-2026-10-01"
+    },
+    {
+      "model": "gemini-3.1-flash-lite-preview",
+      "rank": null,
+      "score": null,
+      "coverage": "partial",
+      "eligible": false,
+      "track_scores": {},
+      "version": "ICQ-v1",
+      "cohort": "2026-09-24-to-2026-10-01"
+    },
+    {
+      "model": "gemini-3.1-pro-preview",
+      "rank": null,
+      "score": null,
+      "coverage": "partial",
+      "eligible": false,
+      "track_scores": {},
+      "version": "ICQ-v1",
+      "cohort": "2026-09-24-to-2026-10-01"
+    },
+    {
+      "model": "gemini-3.6-flash",
+      "rank": null,
+      "score": null,
+      "coverage": "partial",
+      "eligible": false,
+      "track_scores": {
+        "categorization": 100.0
+      },
+      "version": "ICQ-v1",
+      "cohort": "2026-09-24-to-2026-10-01"
+    },
+    {
+      "model": "gemini-3.7-flash",
+      "rank": null,
+      "score": null,
+      "coverage": "partial",
+      "eligible": false,
+      "track_scores": {
+        "categorization": 92.0
+      },
+      "version": "ICQ-v1",
+      "cohort": "2026-09-24-to-2026-10-01"
+    },
+    {
+      "model": "gemini-3.8-flash",
+      "rank": 4,
+      "score": 78.75,
+      "coverage": "complete",
+      "eligible": true,
+      "track_scores": {
+        "categorization": 75.0,
+        "image": 60.0,
+        "pdf": 80.0,
+        "browser": 100.0
+      },
+      "version": "ICQ-v1",
+      "cohort": "2026-09-24-to-2026-10-01"
+    },
+    {
+      "model": "gemini-4-carbon",
+      "rank": null,
+      "score": null,
+      "coverage": "partial",
+      "eligible": false,
+      "track_scores": {},
+      "version": "ICQ-v1",
+      "cohort": "2026-09-24-to-2026-10-01"
+    },
+    {
+      "model": "gemini-4-hydrogen",
+      "rank": null,
+      "score": null,
+      "coverage": "partial",
+      "eligible": false,
+      "track_scores": {},
+      "version": "ICQ-v1",
+      "cohort": "2026-09-24-to-2026-10-01"
+    },
+    {
+      "model": "gemini-4-neon",
+      "rank": null,
+      "score": null,
+      "coverage": "partial",
+      "eligible": false,
+      "track_scores": {},
+      "version": "ICQ-v1",
+      "cohort": "2026-09-24-to-2026-10-01"
+    },
+    {
+      "model": "glm-5.3-flash",
+      "rank": null,
+      "score": null,
+      "coverage": "partial",
+      "eligible": false,
+      "track_scores": {
+        "categorization": 76.0
+      },
+      "version": "ICQ-v1",
+      "cohort": "2026-09-24-to-2026-10-01"
+    },
+    {
+      "model": "gpt-5.5",
+      "rank": null,
+      "score": null,
+      "coverage": "partial",
+      "eligible": false,
+      "track_scores": {},
+      "version": "ICQ-v1",
+      "cohort": "2026-09-24-to-2026-10-01"
+    },
+    {
+      "model": "gpt-5.6-luna",
+      "rank": null,
+      "score": null,
+      "coverage": "partial",
+      "eligible": false,
+      "track_scores": {
+        "categorization": 76.0,
+        "image": 55.0
+      },
+      "version": "ICQ-v1",
+      "cohort": "2026-09-24-to-2026-10-01"
+    },
+    {
+      "model": "gpt-5.6-sol",
+      "rank": null,
+      "score": null,
+      "coverage": "partial",
+      "eligible": false,
+      "track_scores": {
+        "categorization": 88.0,
+        "image": 81.0
+      },
+      "version": "ICQ-v1",
+      "cohort": "2026-09-24-to-2026-10-01"
+    },
+    {
+      "model": "gpt-5.6-terra",
+      "rank": null,
+      "score": null,
+      "coverage": "partial",
+      "eligible": false,
+      "track_scores": {
+        "categorization": 80.0,
+        "image": 31.0,
+        "browser": 93.33
+      },
+      "version": "ICQ-v1",
+      "cohort": "2026-09-24-to-2026-10-01"
+    },
+    {
+      "model": "gpt-6-astra",
+      "rank": null,
+      "score": null,
+      "coverage": "partial",
+      "eligible": false,
+      "track_scores": {
+        "browser": 75.0
+      },
+      "version": "ICQ-v1",
+      "cohort": "2026-09-24-to-2026-10-01"
+    },
+    {
+      "model": "gpt-6-luna",
+      "rank": 5,
+      "score": 77.36,
+      "coverage": "complete",
+      "eligible": true,
+      "track_scores": {
+        "categorization": 84.0,
+        "image": 81.0,
+        "pdf": 44.44,
+        "browser": 100.0
+      },
+      "version": "ICQ-v1",
+      "cohort": "2026-09-24-to-2026-10-01"
+    },
+    {
+      "model": "gpt-6-sol",
+      "rank": 2,
+      "score": 89.72,
+      "coverage": "complete",
+      "eligible": true,
+      "track_scores": {
+        "categorization": 83.0,
+        "image": 87.0,
+        "pdf": 88.89,
+        "browser": 100.0
+      },
+      "version": "ICQ-v1",
+      "cohort": "2026-09-24-to-2026-10-01"
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "rank": 3,
+      "score": 83.4,
+      "coverage": "complete",
+      "eligible": true,
+      "track_scores": {
+        "categorization": 84.0,
+        "image": 89.0,
+        "pdf": 77.27,
+        "browser": 83.33
+      },
+      "version": "ICQ-v1",
+      "cohort": "2026-09-24-to-2026-10-01"
+    },
+    {
+      "model": "gpt-6.1-terra",
+      "rank": null,
+      "score": null,
+      "coverage": "partial",
+      "eligible": false,
+      "track_scores": {},
+      "version": "ICQ-v1",
+      "cohort": "2026-09-24-to-2026-10-01"
+    },
+    {
+      "model": "gpt-6.2-astra",
+      "rank": null,
+      "score": null,
+      "coverage": "partial",
+      "eligible": false,
+      "track_scores": {},
+      "version": "ICQ-v1",
+      "cohort": "2026-09-24-to-2026-10-01"
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "rank": null,
+      "score": null,
+      "coverage": "partial",
+      "eligible": false,
+      "track_scores": {},
+      "version": "ICQ-v1",
+      "cohort": "2026-09-24-to-2026-10-01"
+    },
+    {
+      "model": "gpt-oss-120b",
+      "rank": null,
+      "score": null,
+      "coverage": "partial",
+      "eligible": false,
+      "track_scores": {
+        "categorization": 84.0
+      },
+      "version": "ICQ-v1",
+      "cohort": "2026-09-24-to-2026-10-01"
+    },
+    {
+      "model": "kimi-k2.6",
+      "rank": null,
+      "score": null,
+      "coverage": "partial",
+      "eligible": false,
+      "track_scores": {},
+      "version": "ICQ-v1",
+      "cohort": "2026-09-24-to-2026-10-01"
+    },
+    {
+      "model": "kimi-k3",
+      "rank": null,
+      "score": null,
+      "coverage": "partial",
+      "eligible": false,
+      "track_scores": {
+        "categorization": 80.0
+      },
+      "version": "ICQ-v1",
+      "cohort": "2026-09-24-to-2026-10-01"
+    },
+    {
+      "model": "llamaparse",
+      "rank": null,
+      "score": null,
+      "coverage": "partial",
+      "eligible": false,
+      "track_scores": {},
+      "version": "ICQ-v1",
+      "cohort": "2026-09-24-to-2026-10-01"
+    },
+    {
+      "model": "opus-4.8",
+      "rank": null,
+      "score": null,
+      "coverage": "partial",
+      "eligible": false,
+      "track_scores": {},
+      "version": "ICQ-v1",
+      "cohort": "2026-09-24-to-2026-10-01"
+    },
+    {
+      "model": "opus-5",
+      "rank": null,
+      "score": null,
+      "coverage": "partial",
+      "eligible": false,
+      "track_scores": {
+        "categorization": 80.0,
+        "image": 78.0
+      },
+      "version": "ICQ-v1",
+      "cohort": "2026-09-24-to-2026-10-01"
+    },
+    {
+      "model": "opus-5.5",
+      "rank": 1,
+      "score": 90.31,
+      "coverage": "complete",
+      "eligible": true,
+      "track_scores": {
+        "categorization": 88.0,
+        "image": 85.0,
+        "pdf": 88.24,
+        "browser": 100.0
+      },
+      "version": "ICQ-v1",
+      "cohort": "2026-09-24-to-2026-10-01"
+    },
+    {
+      "model": "qwen3.6-27b",
+      "rank": null,
+      "score": null,
+      "coverage": "partial",
+      "eligible": false,
+      "track_scores": {},
+      "version": "ICQ-v1",
+      "cohort": "2026-09-24-to-2026-10-01"
+    },
+    {
+      "model": "qwen3.8-27b",
+      "rank": null,
+      "score": null,
+      "coverage": "partial",
+      "eligible": false,
+      "track_scores": {
+        "categorization": 76.0,
+        "image": 11.0
+      },
+      "version": "ICQ-v1",
+      "cohort": "2026-09-24-to-2026-10-01"
+    },
+    {
+      "model": "sonnet-5",
+      "rank": null,
+      "score": null,
+      "coverage": "partial",
+      "eligible": false,
+      "track_scores": {
+        "categorization": 80.0,
+        "image": 47.0
+      },
+      "version": "ICQ-v1",
+      "cohort": "2026-09-24-to-2026-10-01"
+    },
+    {
+      "model": "sonnet-5.5",
+      "rank": null,
+      "score": null,
+      "coverage": "partial",
+      "eligible": false,
+      "track_scores": {
+        "categorization": 92.0,
+        "image": 73.0,
+        "pdf": 68.42
+      },
+      "version": "ICQ-v1",
+      "cohort": "2026-09-24-to-2026-10-01"
+    }
+  ]
+}

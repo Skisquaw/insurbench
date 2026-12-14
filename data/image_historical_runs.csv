@@ -1,0 +1,25 @@
+agreement_pct,cohort,cost_index_pct,evaluation_date,judge_win_or_tie_pct_resolved,model,quality_status,reference_model,success_rate_pct,track
+,october-new-corpus,100.0,20261002,,gemini-3.7-flash,historical-judge-or-agreement; see methodology,gemini-3.7-flash,100.0,image
+,october-new-corpus,375.98,20261002,24.29,gemini-2.5-pro,historical-judge-or-agreement; see methodology,gemini-3.7-flash,100.0,image
+,october-new-corpus,14.12,20261002,38.24,glm-5.3-flash,historical-judge-or-agreement; see methodology,gemini-3.7-flash,100.0,image
+,october-new-corpus,67.77,20261002,18.57,qwen3.8-27b,historical-judge-or-agreement; see methodology,gemini-3.7-flash,96.97,image
+,october-new-corpus,132.15,20261002,16.44,gpt-5.6-luna,historical-judge-or-agreement; see methodology,gemini-3.7-flash,100.0,image
+,historical-ad-hoc,3545.28,20260818,,gemini-2.5-pro,historical-judge-or-agreement; see methodology,gemini-3.7-flash,100.0,image
+,historical-ad-hoc,100.0,20260818,80.0,gemini-3.7-flash,historical-judge-or-agreement; see methodology,gemini-3.7-flash,100.0,image
+,historical-ad-hoc,125.96,20260818,75.0,gpt-5.6-luna,historical-judge-or-agreement; see methodology,gemini-3.7-flash,100.0,image
+,historical-ad-hoc,377.32,20260818,75.0,sonnet-5,historical-judge-or-agreement; see methodology,gemini-3.7-flash,100.0,image
+,historical-ad-hoc,486.86,20260818,,gemini-2.5-pro,historical-judge-or-agreement; see methodology,gemini-3.7-flash,100.0,image
+,historical-ad-hoc,100.0,20260818,77.78,gemini-3.7-flash,historical-judge-or-agreement; see methodology,gemini-3.7-flash,100.0,image
+,historical-ad-hoc,132.23,20260818,43.75,gpt-5.6-luna,historical-judge-or-agreement; see methodology,gemini-3.7-flash,100.0,image
+,historical-ad-hoc,364.48,20260818,81.25,sonnet-5,historical-judge-or-agreement; see methodology,gemini-3.7-flash,100.0,image
+,historical-ad-hoc,,20260901,,fable-5.1-low,historical-judge-or-agreement; see methodology,gemini-3.7-flash,100.0,image
+,historical-ad-hoc,,20260901,,qwen3.8-27b,historical-judge-or-agreement; see methodology,gemini-3.7-flash,100.0,image
+,historical-ad-hoc,,20260901,,qwen3.6-27b,historical-judge-or-agreement; see methodology,gemini-3.7-flash,100.0,image
+,historical-ad-hoc,,20260901,,gemini-2.5-pro,historical-judge-or-agreement; see methodology,gemini-3.7-flash,100.0,image
+,historical-ad-hoc,,20260901,52.94,qwen3.8-27b,historical-judge-or-agreement; see methodology,gemini-3.7-flash,100.0,image
+,historical-ad-hoc,,20260901,,glm-5.3-flash,historical-judge-or-agreement; see methodology,gemini-3.7-flash,0.0,image
+,historical-ad-hoc,,20260901,,kimi-k2.6,historical-judge-or-agreement; see methodology,gemini-3.7-flash,0.0,image
+,historical-ad-hoc,,20260901,,gemini-2.5-pro,historical-judge-or-agreement; see methodology,gemini-3.7-flash,100.0,image
+,historical-ad-hoc,,20260901,71.43,qwen3.8-27b,historical-judge-or-agreement; see methodology,gemini-3.7-flash,100.0,image
+,historical-ad-hoc,,20260901,100.0,glm-5.3-flash,historical-judge-or-agreement; see methodology,gemini-3.7-flash,100.0,image
+,historical-ad-hoc,,20260901,77.78,kimi-k2.6,historical-judge-or-agreement; see methodology,gemini-3.7-flash,100.0,image

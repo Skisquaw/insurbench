@@ -1,0 +1,50 @@
+agreement_pct,cohort,cost_index_pct,evaluation_date,judge_win_or_tie_pct_resolved,model,quality_status,reference_model,success_rate_pct,track
+,december-pdf-pilot,10.77,20261208,,gpt-6-luna,unscored,gemini-3.7-flash,100.0,pdf
+,december-pdf-pilot,85.99,20261208,,gpt-6.1-terra,unscored,gemini-3.7-flash,100.0,pdf
+,december-pdf-pilot,181.43,20261208,,gpt-6.2-sol,unscored,gemini-3.7-flash,100.0,pdf
+,december-pdf-pilot,702.28,20261208,,gpt-6.2-astra,unscored,gemini-3.7-flash,100.0,pdf
+,december-pdf-pilot,313.21,20261208,,gemini-4-hydrogen,unscored,gemini-3.7-flash,100.0,pdf
+,december-pdf-pilot,768.63,20261208,,gemini-4-neon,unscored,gemini-3.7-flash,83.33,pdf
+,december-pdf-pilot,337.35,20261208,,gemini-4-carbon,unscored,gemini-3.7-flash,66.67,pdf
+,december-pdf-pilot,100.0,20261208,,gemini-3.7-flash,unscored,gemini-3.7-flash,100.0,pdf
+,october-new-corpus,202.41,20261001,,gemini-2.5-pro,historical-judge-or-agreement; see methodology,gemini-3.7-flash,100.0,pdf
+,october-new-corpus,100.0,20261001,,gemini-3.7-flash,historical-judge-or-agreement; see methodology,gemini-3.7-flash,100.0,pdf
+,october-new-corpus,366.96,20261002,,gemini-2.5-pro,historical-judge-or-agreement; see methodology,gemini-3.7-flash,100.0,pdf
+,october-new-corpus,100.0,20261002,90.32,gemini-3.7-flash,historical-judge-or-agreement; see methodology,gemini-3.7-flash,100.0,pdf
+,historical-ad-hoc,,20260724,,gemini-2.5-pro,historical-judge-or-agreement; see methodology,gemini-3.7-flash,100.0,pdf
+,historical-ad-hoc,,20260724,75.0,gemini-3.6-flash,historical-judge-or-agreement; see methodology,gemini-3.7-flash,100.0,pdf
+,historical-ad-hoc,,20260724,60.0,gpt-5.6-sol,historical-judge-or-agreement; see methodology,gemini-3.7-flash,100.0,pdf
+,historical-ad-hoc,,20260724,50.0,gpt-5.6-terra,historical-judge-or-agreement; see methodology,gemini-3.7-flash,100.0,pdf
+,historical-ad-hoc,,20260724,33.33,sonnet-5,historical-judge-or-agreement; see methodology,gemini-3.7-flash,100.0,pdf
+,historical-ad-hoc,,20260724,,gemini-2.5-pro,historical-judge-or-agreement; see methodology,gemini-3.7-flash,95.0,pdf
+,historical-ad-hoc,,20260724,91.67,gemini-3.6-flash,historical-judge-or-agreement; see methodology,gemini-3.7-flash,95.0,pdf
+,historical-ad-hoc,,20260724,,gemini-2.5-pro,historical-judge-or-agreement; see methodology,gemini-3.7-flash,95.0,pdf
+,historical-ad-hoc,,20260724,50.0,gpt-5.6-terra,historical-judge-or-agreement; see methodology,gemini-3.7-flash,95.0,pdf
+,historical-ad-hoc,,20260724,64.29,sonnet-5,historical-judge-or-agreement; see methodology,gemini-3.7-flash,95.0,pdf
+,historical-ad-hoc,,20260809,,gemini-2.5-pro,historical-judge-or-agreement; see methodology,gemini-3.7-flash,100.0,pdf
+,historical-ad-hoc,,20260809,66.67,gemini-3.6-flash,historical-judge-or-agreement; see methodology,gemini-3.7-flash,100.0,pdf
+,historical-ad-hoc,,20260809,85.71,sonnet-5,historical-judge-or-agreement; see methodology,gemini-3.7-flash,100.0,pdf
+,historical-ad-hoc,252.81,20260817,,gemini-2.5-pro,historical-judge-or-agreement; see methodology,gemini-3.7-flash,100.0,pdf
+,historical-ad-hoc,268.25,20260817,77.78,gemini-3.6-flash,historical-judge-or-agreement; see methodology,gemini-3.7-flash,100.0,pdf
+,historical-ad-hoc,100.0,20260817,77.78,gemini-3.7-flash,historical-judge-or-agreement; see methodology,gemini-3.7-flash,100.0,pdf
+,historical-ad-hoc,901.55,20260817,72.73,gpt-5.6-sol,historical-judge-or-agreement; see methodology,gemini-3.7-flash,100.0,pdf
+,historical-ad-hoc,364.6,20260817,40.0,gpt-5.6-terra,historical-judge-or-agreement; see methodology,gemini-3.7-flash,100.0,pdf
+,historical-ad-hoc,140.93,20260817,71.43,gpt-5.6-luna,historical-judge-or-agreement; see methodology,gemini-3.7-flash,100.0,pdf
+,historical-ad-hoc,665.13,20260817,80.0,sonnet-5,historical-judge-or-agreement; see methodology,gemini-3.7-flash,100.0,pdf
+,historical-ad-hoc,1066.16,20260817,77.78,opus-5,historical-judge-or-agreement; see methodology,gemini-3.7-flash,92.31,pdf
+,historical-ad-hoc,181.5,20260818,,gemini-2.5-pro,historical-judge-or-agreement; see methodology,gemini-3.7-flash,100.0,pdf
+,historical-ad-hoc,100.0,20260818,66.67,gemini-3.7-flash,historical-judge-or-agreement; see methodology,gemini-3.7-flash,100.0,pdf
+,historical-ad-hoc,,20260818,,llamaparse,historical-judge-or-agreement; see methodology,gemini-3.7-flash,0.0,pdf
+,historical-ad-hoc,172.84,20260818,,gemini-2.5-pro,historical-judge-or-agreement; see methodology,gemini-3.7-flash,100.0,pdf
+,historical-ad-hoc,100.0,20260818,100.0,gemini-3.7-flash,historical-judge-or-agreement; see methodology,gemini-3.7-flash,100.0,pdf
+,historical-ad-hoc,1182.14,20260818,25.0,llamaparse,historical-judge-or-agreement; see methodology,gemini-3.7-flash,100.0,pdf
+,historical-ad-hoc,,20260901,,fable-5.1-low,historical-judge-or-agreement; see methodology,gemini-3.7-flash,60.0,pdf
+,historical-ad-hoc,,20260901,,fable-5-low,historical-judge-or-agreement; see methodology,gemini-3.7-flash,100.0,pdf
+,historical-ad-hoc,,20260901,,fable-5.1-low,historical-judge-or-agreement; see methodology,gemini-3.7-flash,100.0,pdf
+,historical-ad-hoc,,20260902,,sonnet-5,historical-judge-or-agreement; see methodology,gemini-3.7-flash,100.0,pdf
+,historical-ad-hoc,,20260902,,opus-5,historical-judge-or-agreement; see methodology,gemini-3.7-flash,100.0,pdf
+,historical-ad-hoc,,20260902,,gpt-5.6-sol,historical-judge-or-agreement; see methodology,gemini-3.7-flash,100.0,pdf
+,historical-ad-hoc,,20260902,,gpt-5.6-terra,historical-judge-or-agreement; see methodology,gemini-3.7-flash,100.0,pdf
+,historical-ad-hoc,,20260902,,gpt-5.6-luna,historical-judge-or-agreement; see methodology,gemini-3.7-flash,100.0,pdf
+,historical-ad-hoc,100.0,20260902,,gemini-3.7-flash,historical-judge-or-agreement; see methodology,gemini-3.7-flash,100.0,pdf
+,historical-ad-hoc,1209.02,20260902,,llamaparse,historical-judge-or-agreement; see methodology,gemini-3.7-flash,100.0,pdf

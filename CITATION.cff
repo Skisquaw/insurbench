@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite Insurbench when using its published aggregate results."
+title: "Insurbench: AI for Insurance Operations"
+type: dataset
+authors:
+  - name: "Insurbench contributors"
+version: "ICQ-v1"
+date-released: "2026-12-13"
+repository-code: "https://github.com/skisquaw/insurbench"
+abstract: "Aggregate evaluation results for AI models on insurance document understanding and browser workflows. The evaluation corpus and executable harness are private."

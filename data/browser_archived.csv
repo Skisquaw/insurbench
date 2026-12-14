@@ -1,0 +1,9 @@
+carrier,cohort,comparability,latency_index_pct,model,reference_model,source_id,success_rate_pct,track
+mercury,historical-session-mining-before-2026-09-07,"heterogeneous lanes, harness history and model selection; not a controlled cross-model ranking",100.0,gpt-5.6-terra,gpt-5.6-terra,source-browser-archive,100.0,getPolicy
+mercury,historical-session-mining-before-2026-09-07,"heterogeneous lanes, harness history and model selection; not a controlled cross-model ranking",114.0,gpt-5.6-sol,gpt-5.6-terra,source-browser-archive,100.0,getPolicy
+mercury,historical-session-mining-before-2026-09-07,"heterogeneous lanes, harness history and model selection; not a controlled cross-model ranking",245.0,gpt-5.5,gpt-5.6-terra,source-browser-archive,50.0,getPolicy
+mercury,historical-session-mining-before-2026-09-07,"heterogeneous lanes, harness history and model selection; not a controlled cross-model ranking",100.0,gpt-5.6-terra,gpt-5.6-terra,source-browser-archive,100.0,getPOI
+mercury,historical-session-mining-before-2026-09-07,"heterogeneous lanes, harness history and model selection; not a controlled cross-model ranking",177.71,gpt-5.6-sol,gpt-5.6-terra,source-browser-archive,55.56,getPOI
+bamboo,historical-session-mining-before-2026-09-07,"heterogeneous lanes, harness history and model selection; not a controlled cross-model ranking",100.0,gpt-5.6-terra,gpt-5.6-terra,source-browser-archive,75.0,getPolicy
+fairplan,historical-session-mining-before-2026-09-07,"heterogeneous lanes, harness history and model selection; not a controlled cross-model ranking",100.0,gpt-5.6-sol,gpt-5.6-sol,source-browser-archive,0.0,getPolicy
+fairplan,historical-session-mining-before-2026-09-07,"heterogeneous lanes, harness history and model selection; not a controlled cross-model ranking",37.13,gpt-5.5,gpt-5.6-sol,source-browser-archive,36.84,getPolicy

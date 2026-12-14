@@ -1,0 +1,17 @@
+cohort,cost_index_max_pct,cost_index_min_pct,cost_index_pct,latency_index_max_pct,latency_index_min_pct,latency_index_pct,model,reference_model,source_id,status,success_rate_pct,track
+contender-evaluation,,,350.0,,,171.59,gemini-3.8-flash,gpt-6-sol,google-october-2026-report,report_claimed_correct,100.0,getPolicy
+contender-evaluation,,,41.98,,,102.6,gemini-3.8-flash,gpt-6-sol,google-october-2026-report,report_claimed_correct,100.0,getPOI
+contender-evaluation,,,200.0,,,130.68,gpt-6.1-sol,gpt-6-sol,google-october-2026-report,report_claimed_correct,100.0,getPolicy
+contender-evaluation,,,19.08,,,64.29,gpt-6.1-sol,gpt-6-sol,google-october-2026-report,report_claimed_correct,66.67,getPOI
+contender-evaluation,,,8.33,,,106.82,gpt-6-luna,gpt-6-sol,google-october-2026-report,report_claimed_correct,100.0,getPolicy
+contender-evaluation,,,3.82,,,95.45,gpt-6-luna,gpt-6-sol,google-october-2026-report,report_claimed_correct,100.0,getPOI
+contender-evaluation,,,100.0,,,100.0,gpt-6-sol,gpt-6-sol,google-october-2026-report,report_claimed_correct,100.0,getPolicy
+contender-evaluation,,,100.0,,,100.0,gpt-6-sol,gpt-6-sol,google-october-2026-report,report_claimed_correct,100.0,getPOI
+multi-window-reference,250.0,166.67,,140.91,93.18,,gpt-5.6-terra,gpt-6-sol,google-october-2026-report,report_claimed_correct,93.33,getPolicy
+multi-window-reference,68.7,15.27,,113.64,66.23,,gpt-5.6-terra,gpt-6-sol,google-october-2026-report,report_claimed_correct,93.33,getPOI
+contender-evaluation,1083.33,916.67,,,,129.55,opus-5.5,gpt-6-sol,google-october-2026-report,report_claimed_correct,100.0,getPolicy
+contender-evaluation,236.64,213.74,,,,159.74,opus-5.5,gpt-6-sol,google-october-2026-report,report_claimed_correct,100.0,getPOI
+contender-evaluation,,,633.33,,,137.5,sonnet-5.5,gpt-6-sol,google-october-2026-report,report_claimed_correct,100.0,getPolicy
+contender-evaluation,,,,,,,sonnet-5.5,gpt-6-sol,google-october-2026-report,retrieved_not_completion_scored,100.0,getPOI
+contender-evaluation,,,1666.67,,,122.73,gpt-6-astra,gpt-6-sol,google-october-2026-report,report_claimed_correct,75.0,getPolicy
+contender-evaluation,,,1290.08,,,115.58,gpt-6-astra,gpt-6-sol,google-october-2026-report,report_claimed_correct,75.0,getPOI

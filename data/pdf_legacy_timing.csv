@@ -1,0 +1,4 @@
+evaluation_date,latency_index_pct,model,quality_status,reference_model,source_id,success_rate_pct,track
+unknown,100.0,gemini-2.5-pro,not_scored,gemini-2.5-pro,legacy-pdf-timing,100.0,pdf
+unknown,147.74,gemini-3.1-pro-preview,not_scored,gemini-2.5-pro,legacy-pdf-timing,100.0,pdf
+unknown,15.81,gemini-3.1-flash-lite-preview,not_scored,gemini-2.5-pro,legacy-pdf-timing,100.0,pdf

@@ -1,0 +1,40 @@
+{
+  "as_of": "2026-12-13",
+  "corpus_sizes": "withheld",
+  "run_volumes": "withheld",
+  "publication_policy": "Percentages, scores and normalized performance indices only. No corpus sizes, raw outcome tallies, per-call records or total spend.",
+  "sources": [
+    {
+      "id": "google-october-2026-report",
+      "title": "Insurance AI Bakeoff for Google",
+      "test_window": "2026-09-24 through 2026-10-01",
+      "evidence": "aggregate report"
+    },
+    {
+      "id": "historical-runs",
+      "evidence": "normalized aggregate outcomes; independent experiments, not a common cohort"
+    },
+    {
+      "id": "legacy-browser-audits",
+      "evidence": "explicit model-tagged runtime observations, not controlled accuracy"
+    },
+    {
+      "id": "legacy-category-distribution",
+      "evidence": "category shares; model version unknown"
+    },
+    {
+      "id": "legacy-pdf-timing",
+      "evidence": "undated timing comparison; quality unscored"
+    },
+    {
+      "id": "certificate-ab-july20",
+      "evidence": "source-reported paired certificate comparison"
+    },
+    {
+      "id": "legacy-service-qa",
+      "evidence": "provider-level service-quality ratings, not categorization"
+    }
+  ],
+  "limits": "Sample sizes and statistical power are not disclosed. Percentages do not establish significance or permit an independent reconstruction of raw outcomes.",
+  "gpt4_history_status": "Historical categorization configurations are documented; scored GPT-4 comparisons are unavailable."
+}

@@ -1,0 +1,9 @@
+baseline,latency_index_pct,model,pdf_score_pct,reference_model,source_id
+,195.83,gpt-6-sol,88.89,gemini-3.7-flash,google-october-2026-report
+,150.0,opus-5.5,88.24,gemini-3.7-flash,google-october-2026-report
+,354.17,gpt-6.1-sol,77.27,gemini-3.7-flash,google-october-2026-report
+,133.33,fable-5.1-low,76.47,gemini-3.7-flash,google-october-2026-report
+,87.5,sonnet-5.5,68.42,gemini-3.7-flash,google-october-2026-report
+,116.67,gemini-3.8-flash,80.0,gemini-3.7-flash,google-october-2026-report
+,150.0,gpt-6-luna,44.44,gemini-3.7-flash,google-october-2026-report
+True,100.0,gemini-3.7-flash,,gemini-3.7-flash,google-october-2026-report
